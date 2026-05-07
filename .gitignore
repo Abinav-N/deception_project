@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+cowrie-env/
+honours/
+
+# Logs
+*.log
+
+# Secrets
+.env
+
+# OS
+.DS_Store

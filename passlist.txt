@@ -1,0 +1,4 @@
+echo toor >> passlist.txt
+echo letmein123 >> passlist.txt
+echo 123456 >> passlist.txt
+echo password >> passlist.txt
